@@ -1,0 +1,8 @@
+{
+  "id": "serverswitch",
+  "name": "ServerSwitch",
+  "version": "${version}",
+  "description": "Velocity plugin for cross-server player switching via plugin messaging",
+  "authors": ["Developer"],
+  "main": "com.serverswitch.velocity.ServerSwitchPlugin"
+}

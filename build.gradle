@@ -1,0 +1,9 @@
+// Root project — common configuration for subprojects
+subprojects {
+    group = "com.serverswitch"
+    version = "1.0.0"
+
+    repositories {
+        mavenCentral()
+    }
+}
